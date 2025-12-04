@@ -86,7 +86,7 @@ function removerBaralho(id) {
     decks.splice(index, 1);
     flashcards = flashcards.filter(f => f.idBaralho !== id);
 
-    console.log("✅ Baralho e seus flashcards foram removidos!");
+    console.log("✅ Seu baralho e seus flashcards foram removidos!");
 }
 
 function removerFlashcard(id) {
