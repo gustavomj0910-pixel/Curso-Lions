@@ -1,3 +1,3 @@
-const { exibirMenu } = require('./menu');
+const { exibirMenu } = require('./Menu');
 
 exibirMenu();
