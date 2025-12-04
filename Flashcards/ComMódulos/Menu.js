@@ -10,7 +10,7 @@ const {
     removerBaralho,
     removerFlashcard,
     buscarPorPergunta
-} = require('./decks');
+} = require('./Decks');
 
 const rl = readline.createInterface({
     input: process.stdin,
